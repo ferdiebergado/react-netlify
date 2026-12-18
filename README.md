@@ -25,11 +25,11 @@ A modern React + TypeScript application deployed on Netlify with serverless func
 
 ## Project Structure
 
-- [src](src) — React app, pages, hooks, shared UI components, and auth client code
-- [netlify/functions](netlify/functions) — serverless API handlers
-- [netlify/edge-functions](netlify/edge-functions) — edge middleware and shared helpers
-- [backend](backend) — auth, session, database, and service logic
-- [shared](shared) — cross-target types, schemas, and constants
+- [src/app](src/app) — React app, pages, hooks, shared UI components, and auth client code
+- [src/netlify/functions](src/netlify/functions) — serverless API handlers
+- [src/netlify/edge-functions](src/netlify/edge-functions) — edge middleware and shared helpers
+- [src/backend](src/backend) — auth, session, database, and service logic
+- [src/shared](shared) — cross-target types, schemas, and constants
 - [tests](tests) — database and test helpers
 
 ## Getting Started
